@@ -25,9 +25,8 @@ Price data is fetched from **Yahoo Finance** using the `yfinance` Python package
 
 ### GBM Simulation
 - Simulate `M` paths over `N` time steps using the discretized SDE:  
-\[
-S_{t+\Delta t} = S_t \exp\Big((\mu - \frac{1}{2}\sigma^2)\Delta t + \sigma \sqrt{\Delta t} \, Z\Big), \quad Z \sim \mathcal{N}(0,1)
-\]  
+S_{t+Δt} = S_t * exp((μ - 0.5*σ²) * Δt + σ * sqrt(Δt) * Z),  Z ~ N(0,1)
+
 
 ### Visualization
 - Plot all simulated paths with **expected price** and **95% confidence band**  
